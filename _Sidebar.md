@@ -1,6 +1,6 @@
 ## Scaleform Events
 
-* cS.HeistFinale
+* [cS.HeistFinale](https://github.com/CritteRo/fivem-scaleform-lib/wiki/cS.HeistFinale)
 * cS.banner
 * cS.missionQuit
 * cS.SplashText
