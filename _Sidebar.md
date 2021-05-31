@@ -8,3 +8,4 @@
 * cS.Countdown
 * cS.MidsizeBanner
 * cS.resultsPanel
+* cS.Credits
